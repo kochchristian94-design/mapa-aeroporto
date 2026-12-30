@@ -3,14 +3,14 @@
   "name": "Porto Alegre/Filho Intl, RS, BR",
   "lat": -29.994,
   "lon": -51.171,
-  "updated_utc": "2026-12-30T11:17:54Z",
-  "obs_time_utc": "2026-12-30T11:00:00.000Z",
+  "updated_utc": "2026-12-30T18:39:40Z",
+  "obs_time_utc": "2026-12-30T18:35:00.000Z",
   "wind": {
     "dir_deg": 330,
-    "speed_kt": 7,
-    "gust_kt": null
+    "speed_kt": 18,
+    "gust_kt": 28
   },
   "visibility_sm": "6+",
   "flight_category": "VFR",
-  "raw_metar": "METAR SBPA 301100Z 33007KT 9999 FEW040 BKN100 26/21 Q1006"
+  "raw_metar": "SPECI SBPA 301835Z 33018G28KT 9999 VCSH SCT035 FEW040TCU 37/22 Q1000"
 }
